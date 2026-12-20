@@ -1,0 +1,3 @@
+@import "tailwindcss";
+@theme { --font-display: "Arial", "Helvetica Neue", sans-serif; --font-sans: "Arial", "Helvetica Neue", sans-serif; --color-egts-navy: #0b2542; --color-egts-blue: #1769d2; }
+:root{color-scheme:light}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:#10253d;font-family:Arial,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}::selection{background:#c9e0ff;color:#071c36}img{font-size:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

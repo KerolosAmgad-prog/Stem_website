@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { ProductBrowser } from "@/components/products/product-browser";
+export const metadata: Metadata = { title: "Products" };
+export default function ProductsPage() { return <><section className="bg-[#071c36] px-6 py-16 text-white md:px-16 md:py-24"><div className="mx-auto max-w-[1296px]"><span className="text-[10px] font-semibold uppercase tracking-[.2em] text-blue-300">Equipment portfolio</span><h1 className="mt-6 font-[family-name:var(--font-display)] text-5xl font-medium tracking-[-.06em] md:text-7xl">Built for the<br/>heavy lifting.</h1><p className="mt-6 max-w-xl text-sm leading-7 text-white/65">Explore equipment from trusted global manufacturers, supported by a team based here in Egypt.</p></div></section><section className="mx-auto max-w-[1296px] px-6 py-14 md:px-16 md:py-20"><ProductBrowser/></section></>; }
