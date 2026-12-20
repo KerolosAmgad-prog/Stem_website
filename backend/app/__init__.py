@@ -1,0 +1,1 @@
+"""School attendance backend package."""
